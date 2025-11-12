@@ -1,0 +1,15 @@
+# Ignorar carpeta de Visual Studio
+.vs/
+
+# Ignorar binarios y obj
+bin/
+obj/
+
+# Ignorar paquetes de NuGet
+*.nupkg
+packages/
+
+# Archivos temporales
+*.user
+*.suo
+*.log
